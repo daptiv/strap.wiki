@@ -10,3 +10,5 @@ You need 2 network cards attached to your VM.  One is for internet access, and i
 
 #### NatNetwork configuration
 [[https://github.com/daptiv/strap.wiki/blob/master/images/virtualbox/nat-network.png]]
+
+![test](https://github.com/daptiv/strap.wiki/blob/master/images/virtualbox/nat-network.png)
