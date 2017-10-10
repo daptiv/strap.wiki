@@ -32,4 +32,4 @@ Typically, you will create 1 host-only network for VirtualBox after it is instal
   2. Server Mask: 255.255.255.0
   3. Lower Address Bound: 192.168.57.101
   4. Upper Address Bound: 192.168.57.254
-[[/images/virtualbox/host-only-dhcp-server.png]]
+[[/images/virtualbox/host-only-network-dhcp-server.png]]
