@@ -12,6 +12,6 @@ You need 2 network cards attached to your VM.  One is for internet access, and i
 Typically, you will create 1 NatNetwork for VirtualBox after it is installed, and you won't need to modify it again.  Steps are:
 1. Open VirtualBox preferences (not settings for a specific VM)
 2. Select the Network tab and add a new NAT network.
-[[/images/virtualbox/nat-network.png]]
+[[/images/virtualbox/nat-network.png|width=700|NatNetwork]]
 3. Edit your network.  Leave the name as the default, "NatNetwork".  Network CIDR should be 10.0.2.0/24, supports DHCP should be checked, and disable IPv6.  No ports need to be forwarded.
-[[/images/virtualbox/nat-network-settings.png|NatNetwork settings|width=700]]
+[[/images/virtualbox/nat-network-settings.png|width=700|NatNetwork settings]]
