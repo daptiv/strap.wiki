@@ -23,13 +23,13 @@ Typically, you will create 1 host-only network for VirtualBox after it is instal
 3. Select the Host-only Networks sub-tab and add a new Host-only Network adapter.
 [[/images/virtualbox/host-only-network.png]]
 4. You will need to change the VirtualBox defaults for the Host-only network that we're setting up.
-  1. IPv4 Address: 192.168.57.1
-  2. IPv6 Address: clear this field
-  3. IPv6 Prefix Length: leave at 0
+    1. IPv4 Address: 192.168.57.1
+    2. IPv6 Address: clear this field
+    3. IPv6 Prefix Length: leave at 0
 [[/images/virtualbox/host-only-network-adapter.png]]
 5. Select the DHCP Server sub-tab.  You can either disable this entirely (which means your VMs will need a static IP address), you set them as defined below:
-  1. Server Address: 192.168.57.100
-  2. Server Mask: 255.255.255.0
-  3. Lower Address Bound: 192.168.57.101
-  4. Upper Address Bound: 192.168.57.254
+    1. Server Address: 192.168.57.100
+    2. Server Mask: 255.255.255.0
+    3. Lower Address Bound: 192.168.57.101
+    4. Upper Address Bound: 192.168.57.254
 [[/images/virtualbox/host-only-network-dhcp-server.png]]
