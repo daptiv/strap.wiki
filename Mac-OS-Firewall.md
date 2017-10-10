@@ -6,7 +6,7 @@ You may find that you are unable to reach resources from your guest VMs that are
 [[/images/mac-firewall/system-preferences.png]]
 2. Select Security & Privacy
 3. Select the Firewall tab
-[[/imges/mac-firewall/system-preferences-firewall.png]]
+[[/images/mac-firewall/system-preferences-firewall.png]]
 4. Click the lock to make changes
 5. Make sure your firewall is enabled
 
