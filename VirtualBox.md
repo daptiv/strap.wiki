@@ -1,7 +1,7 @@
 VirtualBox
 ==========
 
-## IMPORANT: You should not perform these configuration steps manually, they're peformed by strap.
+## IMPORANT: You should not perform these configuration steps manually, they're performed by strap.
 
 VirtualBox requires some specific setup steps. You can use this as a way to compare your settings if you need to troubleshoot anything.
 
